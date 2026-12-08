@@ -1,1 +1,293 @@
-[]
+[
+  {
+    "id": "sm_foundation",
+    "name": "SM Foundation College Scholarship Program",
+    "provider": "SM Foundation, Inc.",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H"],
+      "income": ["I1"],
+      "course": ["ENG", "CS_IT", "BUSINESS_ACCT", "EDUCATION"]
+    }
+  },
+  {
+    "id": "qc_academic",
+    "name": "QC Academic Scholarship",
+    "provider": "Quezon City Youth Development Office (QCYDO)",
+    "criteria": {
+      "gwa": ["H"],
+      "residency": ["QC"]
+    }
+  },
+  {
+    "id": "iskolar_ni_gob_sap",
+    "name": "Iskolar ni Gob SAP",
+    "provider": "Rizal Provincial Government",
+    "criteria": {
+      "year": ["Y0"],
+      "income": ["I1", "I2"],
+      "residency": ["Rizal"]
+    }
+  },
+  {
+    "id": "gbf_stem",
+    "name": "GBF STEM-College Scholarship",
+    "provider": "Gokongwei Brothers Foundation",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "income": ["I1", "I2"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH"]
+    }
+  },
+  {
+    "id": "pasig_city_scholarship",
+    "name": "Pasig City Scholarship Program",
+    "provider": "Pasig City Government",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "income": ["I1"],
+      "residency": ["Pasig"]
+    }
+  },
+  {
+    "id": "pag_asa_pasig",
+    "name": "PAG-ASA Scholarship Program",
+    "provider": "Pasig City Government",
+    "criteria": {
+      "year": ["Y0"],
+      "income": ["I1", "I2"],
+      "residency": ["Pasig"]
+    }
+  },
+  {
+    "id": "lani_taguig",
+    "name": "L.A.N.I. Scholarship Program",
+    "provider": "Taguig City Government",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "residency": ["Taguig"]
+    }
+  },
+  {
+    "id": "dr_pio_valenzuela",
+    "name": "Dr. Pio Valenzuela Scholarship Program",
+    "provider": "Valenzuela City Government",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H", "M"],
+      "income": ["I1"],
+      "residency": ["Valenzuela"]
+    }
+  },
+  {
+    "id": "makati_college",
+    "name": "Makati College Scholarship Program",
+    "provider": "City Government of Makati",
+    "criteria": {
+      "gwa": ["H"],
+      "residency": ["Makati"]
+    }
+  },
+  {
+    "id": "muntinlupa_cares",
+    "name": "Muntinlupa CARES Scholarship",
+    "provider": "Muntinlupa Scholarship Division",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "residency": ["Muntinlupa"]
+    }
+  },
+  {
+    "id": "megaworld_foundation",
+    "name": "Megaworld Foundation Scholarship Program",
+    "provider": "Megaworld Foundation, Inc.",
+    "criteria": {
+      "year": ["Y0", "Y1", "Y2"],
+      "gwa": ["H", "M"],
+      "income": ["I1", "I2"]
+    }
+  },
+  {
+    "id": "ched_cmsp",
+    "name": "CHED Merit Scholarship Program (CMSP)",
+    "provider": "Commission on Higher Education (CHED)",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H"],
+      "income": ["I1", "I2"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION", "AGRI"]
+    }
+  },
+  {
+    "id": "dost_sei_undergrad",
+    "name": "DOST-SEI Undergraduate Scholarship (RA 7687 & Merit)",
+    "provider": "DOST - Science Education Institute (DOST-SEI)",
+    "criteria": {
+      "year": ["Y0"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION"]
+    }
+  },
+  {
+    "id": "dost_sei_jlss",
+    "name": "DOST-SEI Junior Level Science Scholarship (JLSS)",
+    "provider": "DOST - Science Education Institute (DOST-SEI)",
+    "criteria": {
+      "year": ["Y2"],
+      "gwa": ["H", "M"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION"]
+    }
+  },
+  {
+    "id": "gsis_gssp",
+    "name": "GSIS Subsidy for STEM Program (GSSP)",
+    "provider": "Government Service Insurance System (GSIS)",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H"],
+      "income": ["I1", "I2"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH"]
+    }
+  },
+  {
+    "id": "iskolar_ng_landbank",
+    "name": "Iskolar ng LANDBANK Program (ILP)",
+    "provider": "Land Bank of the Philippines (LANDBANK)",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H"],
+      "income": ["I1"],
+      "course": ["AGRI", "ENG", "CS_IT", "BUSINESS_ACCT", "SCIENCE_MATH"]
+    }
+  },
+  {
+    "id": "ched_unifast_tes",
+    "name": "CHED-UniFAST Tertiary Education Subsidy (TES)",
+    "provider": "Commission on Higher Education (CHED) - UniFAST",
+    "criteria": {
+      "income": ["I1"]
+    }
+  },
+  {
+    "id": "owwa_edsp",
+    "name": "OWWA Education for Development Scholarship Program (EDSP)",
+    "provider": "Overseas Workers Welfare Administration (OWWA)",
+    "criteria": {
+      "gwa": ["H", "M"]
+    }
+  },
+  {
+    "id": "ayala_u_go",
+    "name": "Ayala Foundation U-GO Scholar Grant",
+    "provider": "Ayala Foundation, Inc. & U-GO",
+    "criteria": {
+      "year": ["Y0", "Y1", "Y2"],
+      "gwa": ["H", "M"],
+      "income": ["I1", "I2"]
+    }
+  },
+  {
+    "id": "aboitiz_future_leaders",
+    "name": "Aboitiz Future Leaders Scholarship",
+    "provider": "Aboitiz Foundation, Inc.",
+    "criteria": {
+      "year": ["Y1"],
+      "gwa": ["H", "M"],
+      "course": ["ENG", "CS_IT", "SOCSCI_COMM"]
+    }
+  },
+  {
+    "id": "paranaque_tefap",
+    "name": "Parañaque City Tertiary Education Financial Assistance Program (TEFAP)",
+    "provider": "City Government of Parañaque",
+    "criteria": {
+      "income": ["I1", "I2"],
+      "residency": ["Paranaque"]
+    }
+  },
+  {
+    "id": "ched_bpmsp",
+    "name": "Bagong Pilipinas Merit Scholarship Program (BPMSP)",
+    "provider": "CHED, DepEd & TESDA",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H"],
+      "income": ["I1", "I2"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION", "AGRI"]
+    }
+  },
+  {
+    "id": "coscho_cfitf",
+    "name": "Scholarship Program for Coconut Farmers and Their Families (CoScho / CFITF)",
+    "provider": "CHED & Philippine Coconut Authority (PCA)",
+    "criteria": {
+      "course": ["AGRI", "ENG", "BUSINESS_ACCT"]
+    }
+  },
+  {
+    "id": "clfi_nationwide",
+    "name": "CLFI Nationwide Scholarship Program",
+    "provider": "Cebuana Lhuillier Foundation, Inc.",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "income": ["I1", "I2"],
+      "course": ["BUSINESS_ACCT", "ENG", "CS_IT", "SOCSCI_COMM", "OTHER"]
+    }
+  },
+  {
+    "id": "up_presidential_undergrad",
+    "name": "UP Presidential Scholarship (Undergraduate)",
+    "provider": "University of the Philippines Manila",
+    "criteria": {
+      "year": ["Y2", "Y3", "Y4"],
+      "gwa": ["H"]
+    }
+  },
+  {
+    "id": "up_presidential_leadership",
+    "name": "UP Presidential Leadership Grant (Undergraduate)",
+    "provider": "University of the Philippines Manila",
+    "criteria": {
+      "year": ["Y1", "Y2", "Y3", "Y4"]
+    }
+  },
+  {
+    "id": "lcck_scholarship",
+    "name": "Luis Co Chi Kiat (LCCK) Scholarship",
+    "provider": "Luis Co Chi Kiat Foundation / UP Manila",
+    "criteria": {
+      "year": ["Y0"],
+      "gwa": ["H", "M"],
+      "income": ["I1"]
+    }
+  },
+  {
+    "id": "psfi_medical",
+    "name": "Pilipinas Shell Foundation Inc. Medical Scholarship Program",
+    "provider": "Pilipinas Shell Foundation, Inc. / UP Manila",
+    "criteria": {
+      "gwa": ["H", "M"],
+      "income": ["I1", "I2"],
+      "course": ["SCIENCE_MATH", "ENG", "CS_IT", "OTHER"]
+    }
+  },
+  {
+    "id": "upaaa_grant",
+    "name": "UP Alumni Association in America Scholarship Grant",
+    "provider": "UP Alumni Association in America / UP Manila",
+    "criteria": {
+      "year": ["Y3"],
+      "gwa": ["H", "M"],
+      "income": ["I1"]
+    }
+  },
+  {
+    "id": "upaa_alberta",
+    "name": "UP Alumni Association of Alberta, Canada Scholarship Grant",
+    "provider": "UP Alumni Association of Alberta, Canada / UP Manila",
+    "criteria": {
+      "year": ["Y3"],
+      "income": ["I1"],
+      "course": ["ENG", "CS_IT", "SCIENCE_MATH"]
+    }
+  }
+]
