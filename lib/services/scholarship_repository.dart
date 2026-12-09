@@ -163,7 +163,12 @@ class ScholarshipRepository extends ChangeNotifier {
       'id': s.id,
       'name': s.name,
       'provider': s.provider,
+      if (s.type.isNotEmpty) 'type': s.type,
       'criteria': encodedCriteria,
+      if (s.notes.isNotEmpty) 'notes': s.notes,
+      if (s.requirements.isNotEmpty) 'requirements': s.requirements,
+      if (s.benefits.isNotEmpty) 'benefits': s.benefits,
+      if (s.link.isNotEmpty) 'link': s.link,
     };
   }
 
