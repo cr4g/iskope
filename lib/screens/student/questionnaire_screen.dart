@@ -12,17 +12,26 @@ import 'scholarship_details_screen.dart';
 /// Q1–Q5. Each answer is one input symbol fed to the Moore machine.
 /// After every answer the "still possible" card shows λ of the new state.
 class QuestionnaireScreen extends StatefulWidget {
-  const QuestionnaireScreen({super.key, required this.machine});
+  const QuestionnaireScreen({
+    super.key,
+    required this.machine,
+    this.onCompleted,
+  });
 
   final MooreMachine machine;
+
+  /// Called with the 5 input symbols when the student reaches the results.
+  final ValueChanged<List<String>>? onCompleted;
 
   @override
   State<QuestionnaireScreen> createState() => _QuestionnaireScreenState();
 }
 
 class _QuestionnaireScreenState extends State<QuestionnaireScreen> {
-  late final List<String?> _answers =
-      List<String?>.filled(widget.machine.layers.length, null);
+  late final List<String?> _answers = List<String?>.filled(
+    widget.machine.layers.length,
+    null,
+  );
   int _index = 0;
 
   MooreMachine get _m => widget.machine;
@@ -53,6 +62,7 @@ class _QuestionnaireScreenState extends State<QuestionnaireScreen> {
       final symbols = _answers.cast<String>().toList(growable: false);
       final trace = _m.trace(symbols); // List<TraceStep>
       final eligible = trace.last.output; // λ ng final state
+      widget.onCompleted?.call(symbols);
 
       // layer id -> readable label, para sa "Your answers" card
       final answers = <String, String>{

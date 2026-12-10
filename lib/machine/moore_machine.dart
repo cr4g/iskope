@@ -25,12 +25,18 @@ class MooreMachine {
 
   MooreMachine._(this.scholarships, this.layers, this.q0, this._table);
 
-  factory MooreMachine(List<Scholarship> scholarships,
-      {List<Layer> layers = kLayers}) {
+  factory MooreMachine(
+    List<Scholarship> scholarships, {
+    List<Layer> layers = kLayers,
+  }) {
     assert(scholarships.length <= 30, 'Max 30 scholarships (web-safe bitmask)');
     final builder = MachineBuilder(scholarships, layers: layers);
     return MooreMachine._(
-        scholarships, layers, builder.initialState, builder.build());
+      scholarships,
+      layers,
+      builder.initialState,
+      builder.build(),
+    );
   }
 
   /// δ(state, symbol)
@@ -44,9 +50,9 @@ class MooreMachine {
 
   /// λ(state): scholarships eligible in this state.
   List<Scholarship> output(MooreState s) => [
-        for (var i = 0; i < scholarships.length; i++)
-          if (((s.mask >> i) & 1) == 1) scholarships[i],
-      ];
+    for (var i = 0; i < scholarships.length; i++)
+      if (((s.mask >> i) & 1) == 1) scholarships[i],
+  ];
 
   /// Run a (possibly partial) input string from q0.
   MooreState run(List<String> input) {
@@ -60,7 +66,9 @@ class MooreMachine {
   /// Full run with one TraceStep per answered question.
   List<TraceStep> trace(List<String> input) {
     if (input.length != layers.length) {
-      throw ArgumentError('Expected ${layers.length} answers, got ${input.length}');
+      throw ArgumentError(
+        'Expected ${layers.length} answers, got ${input.length}',
+      );
     }
     final steps = <TraceStep>[];
     var s = q0;
@@ -73,6 +81,13 @@ class MooreMachine {
   }
 
   bool isFinal(MooreState s) => s.layer == layers.length;
+
+  /// Q, in the order the builder found them (layer by layer). Read-only.
+  Iterable<MooreState> get states => _table.states;
+
+  /// All transitions leaving [s] (symbol -> target). Read-only.
+  Map<String, MooreState> transitionsFrom(MooreState s) =>
+      _table.transitionsFrom(s);
 
   int get stateCount => _table.stateCount;
   int get finalStateCount => _table.countStates(isFinal);
