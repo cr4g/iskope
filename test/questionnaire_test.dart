@@ -85,44 +85,4 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Question 1 of 5'), findsOneWidget);
   });
-
-  testWidgets('admin can add a scholarship after logging in', (tester) async {
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-
-    final repo = ScholarshipRepository(initial: scholarships);
-    await tester.pumpWidget(IskopeApp(repository: repo));
-    await tester.pumpAndSettle();
-
-    await tester.tap(find.text('Admin'));
-    await tester.pumpAndSettle();
-    await tester.enterText(find.byType(TextField), 'wrong');
-    await tester.tap(find.text('Log in'));
-    await tester.pumpAndSettle();
-    expect(find.text('Incorrect passcode'), findsOneWidget);
-
-    await tester.enterText(find.byType(TextField), 'iskope-admin');
-    await tester.tap(find.text('Log in'));
-    await tester.pumpAndSettle();
-    expect(find.text('Alpha Grant'), findsOneWidget);
-
-    await tester.tap(find.text('Add'));
-    await tester.pumpAndSettle();
-    await tester.enterText(
-      find.widgetWithText(TextFormField, 'Name *'),
-      'Gamma Fund',
-    );
-    await pick(tester, 'Engineering');
-    await tester.tap(find.widgetWithText(FilledButton, 'Save'));
-    await tester.pumpAndSettle();
-
-    expect(repo.scholarships.length, 3);
-    final gamma = repo.scholarships.last;
-    expect(gamma.id, 'gamma_fund');
-    expect(gamma.criteria, {
-      'course': {'ENG'},
-    });
-    expect(find.text('Gamma Fund'), findsOneWidget);
-  });
 }

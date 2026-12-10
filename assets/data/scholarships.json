@@ -3,152 +3,295 @@
     "id": "ched_unifast_tes",
     "name": "CHED-UniFAST Tertiary Education Subsidy (TES)",
     "provider": "Commission on Higher Education (CHED) - UniFAST",
+    "type": "National",
     "criteria": {
       "income": ["I1"]
-    }
+    },
+    "notes": {
+      "gwa": "Meets admission and retention policies of HEI",
+      "income": "Listahanan 2.0 / 4Ps beneficiaries or low-income households",
+      "residency": "Any (Filipino citizen)",
+      "course": "Any (at SUCs, CHED-recognized LUCs, or listed Private HEIs)"
+    },
+    "requirements": ["Enrollment in eligible HEI", "No previous undergraduate degree", "DSWD/Listahanan validation"],
+    "benefits": "Up to PHP 60,000/yr (tuition/fees and educational expenses; +PHP 30,000 for PWDs)",
+    "link": "https://legacy.ched.gov.ph/unifast/"
   },
   {
     "id": "ched_cmsp",
     "name": "CHED Merit Scholarship Program (CMSP)",
     "provider": "Commission on Higher Education (CHED)",
+    "type": "National",
     "criteria": {
       "year": ["Y0"],
       "gwa": ["H"],
       "income": ["I1", "I2"],
       "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION", "AGRI"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 96% (Full Merit) or 93% (Half Merit)",
+      "income": "<= PHP 400,000/yr",
+      "residency": "Any (Filipino citizen)",
+      "course": "CHED Priority Programs (IT, Engineering & Technology, Science & Math, Agriculture/Forestry/Fisheries, Teacher Education)"
+    },
+    "requirements": ["Birth Certificate", "SHS Report Card/GWA Cert", "Parents' ITR/Tax Exemption", "Good Moral Character"],
+    "benefits": "Up to PHP 120,000/yr (tuition, stipend, book/connectivity allowance)",
+    "link": "https://grants.r5.ched.gov.ph/scholarships/cmsp"
   },
   {
     "id": "dost_sei_undergrad",
     "name": "DOST-SEI Undergraduate Scholarship (RA 7687 & Merit)",
     "provider": "DOST - Science Education Institute (DOST-SEI)",
+    "type": "National",
     "criteria": {
       "year": ["Y0"],
       "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION"]
-    }
+    },
+    "notes": {
+      "gwa": "STEM strand: no fixed GWA; Non-STEM: Top 5% of graduating class",
+      "income": "RA 7687: Below poverty threshold; Merit: No income limit",
+      "residency": "Any (Natural-born Filipino citizen)",
+      "course": "DOST-SEI Priority S&T Courses (STEM, Engineering, Basic/Applied Sciences, S&T Teaching)"
+    },
+    "requirements": ["Qualifying Exam", "Birth Cert", "Form 137/Grades", "Good Moral", "Income docs (RA 7687)", "Return service"],
+    "benefits": "Up to PHP 40,000/yr tuition + PHP 8,000/mo stipend + PHP 10,000/yr book allowance + PHP 10,000 thesis grant",
+    "link": "https://region6.dost.gov.ph/dost-undergraduate-scholarship-programs/"
   },
   {
     "id": "dost_sei_jlss",
     "name": "DOST-SEI Junior Level Science Scholarship (JLSS)",
     "provider": "DOST - Science Education Institute (DOST-SEI)",
+    "type": "National",
     "criteria": {
       "year": ["Y2"],
       "gwa": ["H", "M"],
       "course": ["ENG", "CS_IT", "SCIENCE_MATH", "EDUCATION"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 83% (no failing grade)",
+      "income": "RA 7687: Below socio-economic threshold; Merit/RA 10612: No income limit",
+      "residency": "Any (Natural-born Filipino citizen)",
+      "course": "DOST-SEI Priority S&T Courses"
+    },
+    "requirements": ["Qualifying Exam", "College grades/TOR", "Good Moral", "Good Health", "Return service"],
+    "benefits": "Up to PHP 40,000/yr tuition + PHP 8,000/mo stipend + PHP 10,000/yr book allowance + thesis grant",
+    "link": "https://region1.dost.gov.ph/wp-content/uploads/2024/04/Scholarship_JLSS_Brochure_2023_updated_copy.pdf"
   },
   {
     "id": "gbf_stem",
     "name": "GBF STEM-College Scholarship",
     "provider": "Gokongwei Brothers Foundation",
+    "type": "Private",
     "criteria": {
       "gwa": ["H", "M"],
       "income": ["I1", "I2"],
       "course": ["ENG", "CS_IT", "SCIENCE_MATH"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 85% o 2.0 or equivalent",
+      "income": "Need of financial support"
+    },
+    "requirements": ["Online exam", "Interview"],
+    "benefits": "PHP 80,000-120,000 fixed annual grant",
+    "link": "https://www.gokongweibrothersfoundation.org/programs/gbf-stem-scholarship-for-excellence"
   },
   {
     "id": "ayala_u_go",
     "name": "Ayala Foundation U-GO Scholar Grant",
     "provider": "Ayala Foundation, Inc. & U-GO",
+    "type": "Private",
     "criteria": {
       "year": ["Y0", "Y1", "Y2"],
       "gwa": ["H", "M"],
       "income": ["I1", "I2"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 85% (no failing grades)",
+      "income": "<= PHP 400,000/yr (need-based)",
+      "residency": "Any (Female Filipino citizen)",
+      "course": "Any (at public or state universities/colleges)"
+    },
+    "requirements": ["No disciplinary cases", "Active community involvement", "Must not hold another scholarship"],
+    "benefits": "PHP 40,000/yr",
+    "link": "https://ayalafoundation.org/programs/scholarships/"
   },
   {
     "id": "clfi_nationwide",
     "name": "CLFI Nationwide Scholarship Program",
     "provider": "Cebuana Lhuillier Foundation, Inc.",
+    "type": "Private",
     "criteria": {
       "gwa": ["H", "M"],
       "income": ["I1", "I2"],
       "course": ["BUSINESS_ACCT", "ENG", "CS_IT", "SOCSCI_COMM", "OTHER"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 85% or equivalent from the last semester/school attended; no failing mark",
+      "income": "Total annual family income ≤ PHP 350,000",
+      "residency": "Any (Filipino citizen; public university/college only)",
+      "course": "Accountancy/Finance Management, Business, Hotel & Restaurant Management, Hospitality Management, Electrical/Civil/Mechanical/Industrial Engineering, Architecture, Psychology, Information Technology"
+    },
+    "requirements": ["Applicant or qualified relative must be a Cebuana Lhuillier client", "24K Loyalty Card", "Microsavings account", "Proof of income", "Good moral certificate", "Current enrollment/registration", "Interview"],
+    "benefits": "Fixed stipend of up to PHP 50,000 for school-related and living expenses; learning sessions; outreach; leadership boot camp; Education-to-Employment opportunities",
+    "link": "https://www.cebuanafoundation.org/qualification.php"
   },
   {
     "id": "owwa_edsp",
     "name": "OWWA Education for Development Scholarship Program (EDSP)",
     "provider": "Overseas Workers Welfare Administration (OWWA)",
+    "type": "National",
     "criteria": {
       "gwa": ["H", "M"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 80% (incoming 1st yr) or 85% (already enrolled)",
+      "income": "N/A (Active OWWA member OFW dependent)",
+      "residency": "Any (Qualified dependent of active OWWA member)",
+      "course": "Any 4- or 5-year baccalaureate course"
+    },
+    "requirements": ["Single", "Active OWWA membership of OFW parent/sponsor", "Proof of identity", "Academic records"],
+    "benefits": "Up to PHP 60,000/yr",
+    "link": "https://ro11.dole.gov.ph/news/owwa-opens-scholarship-for-ofw-dependents/"
   },
   {
     "id": "qc_academic",
     "name": "QC Academic Scholarship",
     "provider": "Quezon City Youth Development Office (QCYDO)",
+    "type": "Local (LGU)",
     "criteria": {
       "gwa": ["H"],
       "residency": ["QC"]
-    }
+    },
+    "notes": {
+      "gwa": "1.75 or equivalent"
+    },
+    "requirements": [],
+    "benefits": "PHP 80,000 tuition grant + PHP 25,000 stipend per school year",
+    "link": "https://quezoncity.gov.ph/qcitizen-guides/qc-scholars-guide/"
   },
   {
     "id": "pasig_city_scholarship",
     "name": "Pasig City Scholarship Program",
     "provider": "Pasig City Government",
+    "type": "Local (LGU)",
     "criteria": {
       "gwa": ["H", "M"],
       "income": ["I1"],
       "residency": ["Pasig"]
-    }
+    },
+    "notes": {
+      "gwa": "0.85",
+      "income": "<= 20000/mo"
+    },
+    "requirements": ["Documents", "Interview"],
+    "benefits": "PHP 22500/yr",
+    "link": "https://assets.pasigcity.gov.ph/storage/attachments/education_unit/686b2985905ca1751853445Citizen_s%20Charter%20English.pdf"
   },
   {
     "id": "lani_taguig",
     "name": "L.A.N.I. Scholarship Program",
     "provider": "Taguig City Government",
+    "type": "Local (LGU)",
     "criteria": {
       "gwa": ["H", "M"],
       "residency": ["Taguig"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 2.50 (1.75+ for merit incentive)",
+      "residency": "Taguig City resident for at least 3 years"
+    },
+    "requirements": ["Application form", "COR", "Good Moral", "Grades", "Voter's ID/Cert"],
+    "benefits": "PHP 5,000/yr minimum up to full/merit tiers",
+    "link": "https://tcu.edu.ph/lani-scholarship"
   },
   {
     "id": "dr_pio_valenzuela",
     "name": "Dr. Pio Valenzuela Scholarship Program",
     "provider": "Valenzuela City Government",
+    "type": "Local (LGU)",
     "criteria": {
       "year": ["Y0"],
       "gwa": ["H", "M"],
       "income": ["I1"],
       "residency": ["Valenzuela"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 85% (no grade below 85%)",
+      "income": "<= PHP 120,000/yr",
+      "residency": "Valenzuela City resident for at least 4 years"
+    },
+    "requirements": ["ITR/Non-Filing Cert", "Report cards", "Residency/Indigency", "Interview"],
+    "benefits": "PHP 30,000/yr (PHP 15,000 per sem)",
+    "link": "https://valenzuela.gov.ph/drpioscholarship/"
   },
   {
     "id": "makati_college",
     "name": "Makati College Scholarship Program",
     "provider": "City Government of Makati",
+    "type": "Local (LGU)",
     "criteria": {
       "gwa": ["H"],
       "residency": ["Makati"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 1.50",
+      "course": "Any (partner SUCs: UP, PNU, UMak)"
+    },
+    "requirements": ["Application form", "Service contract", "Grades", "Residency proof"],
+    "benefits": "Full tuition + PHP 2,000-4,000/mo stipend + book allowance",
+    "link": "https://www.makati.gov.ph/content/news/7021"
   },
   {
     "id": "muntinlupa_cares",
     "name": "Muntinlupa CARES Scholarship",
     "provider": "Muntinlupa Scholarship Division",
+    "type": "Local (LGU)",
     "criteria": {
       "gwa": ["H", "M"],
       "residency": ["Muntinlupa"]
-    }
+    },
+    "notes": {
+      "gwa": "At least 2.50",
+      "residency": "Muntinlupa (both parents registered voters)"
+    },
+    "requirements": ["Affidavit of undertaking", "20 hrs community service/sem"],
+    "benefits": "Up to PHP 5,000 twice per year",
+    "link": "https://www.wcscholarscout.com/resources/muntinlupa-scholarship-2026-college-guide"
   },
   {
     "id": "paranaque_tefap",
     "name": "Parañaque City Tertiary Education Financial Assistance Program (TEFAP)",
     "provider": "City Government of Parañaque",
+    "type": "Local (LGU)",
     "criteria": {
       "income": ["I1", "I2"],
       "residency": ["Paranaque"]
-    }
+    },
+    "notes": {
+      "gwa": "Based on academic performance tiers",
+      "income": "Need-based financial assistance",
+      "residency": "Parañaque City"
+    },
+    "requirements": ["HELP Citizen Card / GCash account", "Enrollment/academic records"],
+    "benefits": "PHP 4,000 - PHP 6,000 per semester (depending on academic performance)",
+    "link": "https://mb.com.ph/2026/11/14/nearly-6000-paranaque-college-students-get-cash-aid"
   },
   {
     "id": "iskolar_ni_gob_sap",
     "name": "Iskolar ni Gob SAP",
     "provider": "Rizal Provincial Government",
+    "type": "Local (LGU)",
     "criteria": {
       "year": ["Y0"],
       "income": ["I1", "I2"],
       "residency": ["Rizal"]
-    }
+    },
+    "notes": {
+      "income": "<= 350,000/yr",
+      "residency": "Rizal resident for at least 3 years"
+    },
+    "requirements": ["Oral and written examination"],
+    "benefits": "PHP 5,000 per sem",
+    "link": "https://www.rizalprovince.ph/pages/iskolarnigob.html"
   }
 ]
