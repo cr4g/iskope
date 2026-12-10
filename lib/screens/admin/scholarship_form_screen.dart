@@ -79,15 +79,25 @@ class _ScholarshipFormScreenState extends State<ScholarshipFormScreen> {
       );
       return;
     }
-    final s = Scholarship(
-      id: id,
-      name: _name.text.trim(),
-      provider: _provider.text.trim(),
-      criteria: {
-        for (final e in _criteria.entries)
-          if (e.value.isNotEmpty) e.key: Set<String>.of(e.value),
-      },
-    );
+    final newCriteria = <String, Set<String>>{
+      for (final e in _criteria.entries)
+        if (e.value.isNotEmpty) e.key: Set<String>.of(e.value),
+    };
+    // When editing, keep the display-only details (benefits, requirements,
+    // link, notes, type) that this form does not expose.
+    final s = _editing
+        ? widget.initial!.copyWith(
+            id: id,
+            name: _name.text.trim(),
+            provider: _provider.text.trim(),
+            criteria: newCriteria,
+          )
+        : Scholarship(
+            id: id,
+            name: _name.text.trim(),
+            provider: _provider.text.trim(),
+            criteria: newCriteria,
+          );
     if (_editing) {
       widget.repository.update(widget.initial!.id, s);
     } else {

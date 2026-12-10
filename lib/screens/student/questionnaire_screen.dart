@@ -50,10 +50,25 @@ class _QuestionnaireScreenState extends State<QuestionnaireScreen> {
   void _next() {
     if (_answers[_index] == null) return;
     if (_isLast) {
-      final answers = _answers.cast<String>().toList(growable: false);
+      final symbols = _answers.cast<String>().toList(growable: false);
+      final trace = _m.trace(symbols); // List<TraceStep>
+      final eligible = trace.last.output; // λ ng final state
+
+      // layer id -> readable label, para sa "Your answers" card
+      final answers = <String, String>{
+        for (var i = 0; i < _layers.length; i++)
+          _layers[i].id: InputEncoder.label(_layers[i].id, symbols[i]),
+      };
+
       Navigator.of(context).push(
         MaterialPageRoute<void>(
-          builder: (_) => ResultsScreen(machine: _m, answers: answers),
+          builder: (_) => ResultsScreen(
+            eligibleScholarships: eligible,
+            trace: trace,
+            answers: answers,
+            onStartOver: () =>
+                Navigator.of(context).popUntil((route) => route.isFirst),
+          ),
         ),
       );
     } else {
