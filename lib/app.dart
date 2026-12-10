@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 
 import 'core/theme.dart';
 import 'machine/moore_machine.dart';
-import 'screens/admin/admin_login_screen.dart';
 import 'screens/student/questionnaire_screen.dart';
 import 'services/scholarship_repository.dart';
 
@@ -60,20 +59,11 @@ class HomeScreen extends StatelessWidget {
   final ScholarshipRepository repository;
 
   void _start(BuildContext context) {
-    // Build the machine from the current scholarship list, so admin
-    // edits made in this session are reflected in the next run.
+    // Build the machine from the loaded scholarship list.
     final machine = MooreMachine(repository.scholarships);
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => QuestionnaireScreen(machine: machine),
-      ),
-    );
-  }
-
-  void _admin(BuildContext context) {
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => AdminLoginScreen(repository: repository),
       ),
     );
   }
@@ -123,12 +113,6 @@ class HomeScreen extends StatelessWidget {
                     onPressed: () => _start(context),
                     icon: const Icon(Icons.play_arrow),
                     label: const Text('Start questionnaire'),
-                  ),
-                  const SizedBox(height: 12),
-                  OutlinedButton.icon(
-                    onPressed: () => _admin(context),
-                    icon: const Icon(Icons.admin_panel_settings_outlined),
-                    label: const Text('Admin'),
                   ),
                 ],
               ),

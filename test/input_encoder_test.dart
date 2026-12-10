@@ -216,12 +216,12 @@ void main() {
       await repo.load();
 
       expect(repo.isLoaded, isTrue);
-      expect(repo.scholarships.length, 30);
+      expect(repo.scholarships.length, 16);
 
       final machine = MooreMachine(repo.scholarships);
-      expect(machine.stateCount, 1018);
-      expect(machine.finalStateCount, 827);
-      expect(machine.transitionCount, 1468);
+      expect(machine.stateCount, 406);
+      expect(machine.finalStateCount, 271);
+      expect(machine.transitionCount, 1035);
 
       // Case 1: Incoming freshman, High GWA (1.50), Low income, Pasig, CS
       final profile1 = InputEncoder.encodeProfile(
@@ -236,14 +236,23 @@ void main() {
       expect(
         matches1,
         containsAll(<String>[
-          'sm_foundation',
-          'pasig_city_scholarship',
-          'pag_asa_pasig',
+          'ched_unifast_tes',
           'ched_cmsp',
           'dost_sei_undergrad',
-          'ched_bpmsp',
+          'gbf_stem',
+          'pasig_city_scholarship',
         ]),
       );
+      expect(matches1.toList(), <String>[
+        'ched_unifast_tes',
+        'ched_cmsp',
+        'dost_sei_undergrad',
+        'gbf_stem',
+        'ayala_u_go',
+        'clfi_nationwide',
+        'owwa_edsp',
+        'pasig_city_scholarship',
+      ]);
       expect(matches1, isNot(contains('qc_academic')));
       expect(matches1, isNot(contains('dost_sei_jlss')));
 
@@ -257,10 +266,13 @@ void main() {
         course: 'BS Civil Engineering',
       );
       final matches2 = machine.output(machine.run(profile2)).map((s) => s.id);
-      expect(matches2, contains('dost_sei_jlss'));
-      expect(matches2, contains('gbf_stem'));
-      expect(matches2, isNot(contains('sm_foundation')));
-      expect(matches2, isNot(contains('qc_academic')));
+      expect(matches2.toList(), <String>[
+        'dost_sei_jlss',
+        'gbf_stem',
+        'ayala_u_go',
+        'clfi_nationwide',
+        'owwa_edsp',
+      ]);
 
       // Case 3: Reaches the empty-output final state (λ(q) = ∅, no matches)
       final profileNoMatch = InputEncoder.encodeProfile(
